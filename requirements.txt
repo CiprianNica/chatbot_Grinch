@@ -1,0 +1,5 @@
+# LA LISTA DE LA COMPRA - Instala con: pip install -r requirements.txt
+
+flask==3.1.2 
+python-dotenv==1.0.0
+google-generativeai==0.8.3

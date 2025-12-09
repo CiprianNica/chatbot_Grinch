@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎄❌ Chat con el Grinch ❌🎄</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Cabecera -->
+        <header class="header">
+            <h1>💚 EL GREEN 💚</h1>
+            <p class="subtitle">El ser más amargado de la Navidad te está esperando...</p>
+        </header>
+
+        <!-- Área del Chat -->
+        <div class="chat-container">
+            <div id="chat-box" class="chat-box">
+                <!-- Mensaje de bienvenida -->
+                <div class="message grinch-message">
+                    <div class="avatar">💚</div>
+                    <div class="bubble">
+                        ¡BAH! Otro humano molesto. ¿Qué quieres? ¿Cantarme un villancico? 😤 Mejor escribe algo interesante.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input del usuario -->
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="user-input" 
+                    placeholder="Escribe algo (si te atreves)..." 
+                    autocomplete="off"
+                >
+                <button id="send-btn">
+                    Molestar al Grinch 🎄
+                </button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>⚠️ Advertencia: Este bot odia la Navidad y no tiene filtros ⚠️</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
